@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Si quieres que el fondo no sea blanco total, añade esto: */
+body {
+  @apply bg-gray-50;
+}
